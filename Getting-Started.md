@@ -48,5 +48,56 @@ NRAccount  nrAccount = new NRAccount(ACCOUNT_NAME, API_KEY, KNOWLEDGE_BASE, SERV
 ```
 
 
+```
+@Override                                                                                                       
+public void onConversationIdUpdated(String conversationId) {                                                    
+                                                                                                                
+}                                                                                                               
+                                                                                                                
+@Override                                                                                                       
+public void onConversationTermination(Conversation conversation) {                                              
+                                                                                                                
+}                                                                                                               
+                                                                                                                
+@Override                                                                                                       
+public void onMissingEntities(StatementResponse response, NRConversationEngine.MissingEntitiesHandler handler) {
+                                                                                                                
+}                                                                                                               
+                                                                                                                
+@Override                                                                                                       
+public void handlePersonalInformation(String methodName, NRPrivateInfo privateInfo) {                           
+                                                                                                                
+}                                                                                                               
+                                                                                                                
+@Override                                                                                                       
+public void onError(@NotNull NRError error) {                                                                   
+                                                                                                                
+}                                                                                                               
+                                                                                                                
+@Override                                                                                                       
+public void onInitializeChatHandover() {                                                                        
+                                                                                                                
+}                                                                                                               
+                                                                                                                
+@Override                                                                                                       
+public void onChatHandoverInput(String input) {                                                                 
+                                                                                                                
+}                                                                                                               
+                                                                                                                
+@Override                                                                                                       
+public void onPhoneNumberNavigation(String phoneNumber) {                                                       
+                                                                                                                
+}                                                                                                               
+                                                                                                                
+@Override                                                                                                       
+public boolean onUrlNavigation(String url) {                                                                    
+    return false;                                                                                               
+}                                                                                                               
+                                                                                                                
+@Override                                                                                                       
+public void onInAppNavigation(String navTo) {                                                                   
+                                                                                                                
+}                                                                                                               
+```
 
 
