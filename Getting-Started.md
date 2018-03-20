@@ -32,3 +32,19 @@ dependencies {
     implementation 'com.nanorep.conversation:ui:1.5.1'
 }
 ```
+2. Initializing Conversation
+In the Main Activity
+```
+private static final String ACCOUNT_NAME = "xxx";                                                              
+private static final String API_KEY = "xxx";                                  
+private static final String KNOWLEDGE_BASE = "xxx";                                              
+private static final String SERVER = "xxx";                                                      
+private static final String NULLABLE_MAP_OF_CONTEXTS = null;                                                   
+                                                                                                               
+NRAccount  nrAccount = new NRAccount(ACCOUNT_NAME, API_KEY, KNOWLEDGE_BASE, SERVER, NULLABLE_MAP_OF_CONTEXTS); 
+```
+
+
+
+
+
